@@ -1,0 +1,13 @@
+{
+  "1": {
+    "status": "In Progress",
+    "documents": [
+      { "title": "Resume", "file": "Resume_Aarav_Sharma.pdf", "icon": "description" },
+      { "title": "ID Verification", "file": "Aadhar.pdf", "icon": "verified_user" },
+      { "title": "Education", "file": "Education_Aarav_Sharma.pdf", "icon": "school" },
+      { "title": "Experience", "file": "Experience_Aarav_Sharma.pdf", "icon": "work" },
+      { "title": "Bank Statement", "file": "Bank.pdf", "icon": "account_balance" },
+      { "title": "Background Check", "file": "Background.pdf", "icon": "assignment" }
+    ]
+  }
+}
